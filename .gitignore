@@ -1,0 +1,28 @@
+# Go
+orchestrator/vendor/
+orchestrator/*.exe
+orchestrator/orchestrator
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+agw-simulator/__pycache__/
+
+# Node / React
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.env.local
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/settings.json
